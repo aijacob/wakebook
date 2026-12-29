@@ -17,7 +17,8 @@
     "skills",
     "commands",
     ".claude-plugin",
-    "docs/rules.md"
+    "docs/rules.md",
+    "NOTICE"
   ],
   "engines": {
     "node": ">=20"
@@ -40,7 +41,7 @@
     "agent-skill"
   ],
   "author": "Athul Iyju Jacob <aijacob@oldport.ae>",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "homepage": "https://github.com/aijacob/wakebook#readme",
   "repository": {
     "type": "git",

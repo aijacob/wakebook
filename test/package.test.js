@@ -31,7 +31,7 @@ test('versions and authors agree across package, plugin and marketplace', () => 
   assert.equal(plugin.author.name, AUTHOR);
   assert.equal(market.owner.name, AUTHOR);
   assert.match(readFileSync(join(root, 'action.yml'), 'utf8'), new RegExp(`author: '${AUTHOR}`));
-  assert.match(readFileSync(join(root, 'LICENSE'), 'utf8'), /Copyright \(c\) 2026 Athul Iyju Jacob/);
+  assert.match(readFileSync(join(root, 'NOTICE'), 'utf8'), /Copyright 2026 Athul Iyju Jacob/);
 });
 
 test('skill frontmatter has a name and a short description', () => {

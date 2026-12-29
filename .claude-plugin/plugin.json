@@ -9,6 +9,6 @@
   },
   "homepage": "https://github.com/aijacob/wakebook",
   "repository": "https://github.com/aijacob/wakebook",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": ["changelog", "release-notes", "conventional-commits", "semver", "launch-posts"]
 }

@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/aijacob/wakebook/actions/workflows/ci.yml"><img src="https://github.com/aijacob/wakebook/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://www.npmjs.com/package/wakebook"><img src="https://img.shields.io/npm/v/wakebook" alt="npm"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-blue" alt="Apache 2.0 license"></a>
 </p>
 
 wakebook turns a repository's git history into a `CHANGELOG.md`, GitHub release
@@ -380,4 +380,10 @@ request. Security problems go to [SECURITY.md](SECURITY.md).
 
 ## License
 
-[MIT](LICENSE). Copyright (c) 2026 Athul Iyju Jacob.
+[Apache 2.0](LICENSE). Copyright (c) 2026 Athul Iyju Jacob.
+
+**Using wakebook in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/wakebook/blob/main/NOTICE) file with it, as the license asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with wakebook](https://img.shields.io/badge/made_with-wakebook-blue)](https://github.com/aijacob/wakebook)
+```
